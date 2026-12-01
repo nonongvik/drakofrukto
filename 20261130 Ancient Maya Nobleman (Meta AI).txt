@@ -1,0 +1,56 @@
+20261130 Ancient Maya Nobleman (Meta AI)
+
+VIK’s Image Prompt: Image the man on the left image in the Ancient Maya scene on the right image. Dress him according to the time period. [Original source images are not shown here.]
+
+VIK: 2026-11-30. Did some pre-Columbian Maya men have facial hair? I am wondering about the anthropological accuracy. Does the nobleman look mestizo?
+
+META AI:
+
+Short answer: yes, some could — but your full, dense beard + curly hair is not the typical pre-Columbian Maya look. And yes, the nobleman in the image does read as mestizo. That is mostly because the generator kept your face.
+
+Facial hair
+
+Maya men were not biologically incapable of facial hair. Indigenous American populations on average tend toward sparser, finer facial hair, linked in part to genetics like the EDAR pathway, but individuals varied a lot — some grew mustaches, goatees, or patchy beards, especially with age. 
+
+What made beards rare in practice was culture, not just biology:
+
+Many Mesoamerican men actively plucked facial hair with tweezers / fingernails. Gold tweezers from Tomb 7 at Monte Albán are cited as evidence for this grooming practice.
+
+For the Yucatec Maya specifically, early accounts say mothers scorched children's faces with hot cloths in the belief it would prevent beard growth.
+
+Beards do appear in Maya art, but often on gods, aged figures, or exceptional rulers — e.g. a Classic-period lord on a painted vessel is described as having identical goatee beards, and the aged Sun God Kinich Ahau is shown bearded as a reference to the jaguar. 
+
+So a Maya nobleman with a light mustache/goatee would be plausible as an exception. A thick, full, curly beard like yours would have stood out, and likely would have been plucked if he was following Classic-period fashion.
+
+Does the nobleman look mestizo?
+
+Honestly, yes — and for reasons beyond the beard:
+
+Hair: Classic Maya hair is described as straight, coarse, black / dark brown, worn long, braided, or in a bun/ponytail. Your curly, voluminous hair is much more European / Mediterranean in type.
+
+Face / build: The typical Maya description in these sources is shorter stature, broad head, prominent cheekbones, aquiline nose, straight dark hair. The generated nobleman kept your taller build, narrower face, lighter skin tone, and European facial structure — which is exactly what "mestizo" visually signals to most viewers.
+
+Other missing Maya markers: No cranial shaping / sloping forehead, no filed / jade-inlaid teeth, no tattoos/scarification, no cross-eye ideal, no body paint — all things that would have made a Classic Maya elite look distinctly Maya rather than mixed-ancestry. 
+
+In other words: the costume is Maya, the person in it is still recognizably you — a modern man with Filipino, Chinese, and Southern European ancestry.
+
+If you want a more anthropologically accurate version
+
+I can make one where I change you less literally:
+
+Clean-shaven or just a faint mustache
+Straight black hair, tied back, with a shaved / higher forehead line
+Broader face, darker / warmer skin tone, shorter / stockier build
+Added tattoos, ear spools, jade, body paint, and a sloping forehead profile
+
+Want me to do that more accurate version next, or keep the "you as time-traveler" version where you stay recognizably yourself?
+
+VIK: I’ll just keep the time-traveller.
+
+META AI:
+
+Perfect — time-traveller it is.
+
+That's the fun of the series anyway: it's clearly you dropped into each era, beard and all, not a museum reconstruction.
+
+Want to keep going? Next stop could be Aztec Tenochtitlan, Inca Cusco, or back to Europe before Christianity.

@@ -35,11 +35,11 @@ La novaj detaloj pri Gary faras lian portreton ankoraŭ pli interesa. Li ŝajnas
 
 1. Lia lingva repertuaro
 Gary parolas kvar lingvojn:
-Lingvo	Lia rilato al ĝi
-Kantona	Denaska lingvo
-Angla	Lingvo de lia vivo en Kanado
-Franca	Unu el liaj parolataj lingvoj
-Mandarena	Lernita pro lia dua edzino
+Lingvo | Lia rilato al ĝi
+Kantona | Denaska lingvo
+Angla | Lingvo de lia vivo en Kanado
+Franca | Unu el liaj parolataj lingvoj
+Mandarena | Lernita pro lia dua edzino
 
 Estas aparte interese, ke lia mandarena lernado havis personan motivon: lia dua edzino estis mandarenparolantino.
 
